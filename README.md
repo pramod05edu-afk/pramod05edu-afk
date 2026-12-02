@@ -19,4 +19,4 @@ Python · PyTorch · scikit-learn · YOLO · LangGraph · ChromaDB · FastAPI ·
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/pramodkumar-shivanna/) · pramod051001@gmail.com
+[LinkedIn](https://www.linkedin.com/in/pramodkumar-shivanna/) · pramod051001@gmail.com . [Portfolio]https://pramod05edu-afk.github.io
